@@ -1,6 +1,6 @@
 import logo from './logo.svg';
 import './App.css';
-
+import informationCenter from './Tracker.js'
 
 export default function HomeNav() {
   return (
@@ -14,11 +14,12 @@ export default function HomeNav() {
 
 function MyButton() {
   function handleClick() {
-    alert('You clicked me!');
+   <informationCenter/>
   }
   return (
     <button className="app-button" onClick={handleClick}>
       Start
     </button>
+    
   );
 }

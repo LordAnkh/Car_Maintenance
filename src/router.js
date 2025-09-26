@@ -1,11 +1,11 @@
 import React from "react";
 import './App.css';
 import {BrowserRouter,Routes,Route,Link} from 'react-router-dom'
-
+import InformationCenter from "./Tracker.js";
 import HomeNav from "./Home..js";
 function HomeLink(){ return (<HomeNav/>)}
 
-function Tracker(){ return <h1>Tracker Page</h1>;}
+function Tracker(){ return (<InformationCenter/>);}
 
 function Financial(){ return <h1>Financial Page</h1>;}
 
